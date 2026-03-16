@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XDXDXITERZ | Digital Modder Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&display=swap');
+        
+        :root {
+            --neon-blue: #00f2ff;
+            --deep-blue: #0066ff;
+            --dark: #020205;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: #ffffff;
+            font-family: 'Rajdhani', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-orbitron { font-family: 'Orbitron', sans-serif; }
+
+        /* Background Animasi Aurora */
+        .aurora-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% -20%, #0044ff33 0%, #020205 80%);
+            z-index: -1;
+        }
+
+        /* Card Futuristic */
+        .card-neon {
+            background: rgba(10, 10, 20, 0.7);
+            border: 1px solid rgba(0, 242, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            transition: 0.4s;
+            position: relative;
+        }
+
+        .card-neon:hover {
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 30px rgba(0, 242, 255, 0.2);
+            transform: scale(1.02);
+        }
+
+        /* Kotak Harga Biru (SAMA RATA) */
+        .kotak-biru {
+            background: linear-gradient(135deg, var(--deep-blue), var(--neon-blue));
+            color: white;
+            padding: 5px 0;
+            width: 75px;
+            text-align: center;
+            border-radius: 6px;
+            font-weight: 900;
+            font-size: 0.85rem;
+            font-family: 'Orbitron', sans-serif;
+            box-shadow: 0 0 15px rgba(0, 102, 255, 0.5);
+            flex-shrink: 0;
+        }
+
+        .list-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+            transition: 0.3s;
+        }
+
+        .list-row:hover {
+            background: rgba(0, 242, 255, 0.05);
+            padding-left: 30px;
+        }
+
+        .badge-title {
+            background: linear-gradient(90deg, var(--deep-blue), transparent);
+            padding: 8px 20px;
+            border-left: 4px solid var(--neon-blue);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Tombol Order */
+        .btn-wa {
+            background: #25d366;
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
+            transition: 0.3s;
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(37, 211, 102, 0.6); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="pb-24">
+
+    <div class="aurora-bg"></div>
+
+    <!-- Main Header -->
+    <header class="pt-20 pb-16 text-center animate__animated animate__fadeInDown">
+        <h1 class="text-6xl md:text-8xl font-black font-orbitron tracking-tighter italic text-transparent bg-clip-text bg-gradient-to-b from-white via-blue-400 to-blue-700">
+            XDXDXITERZ
+        </h1>
+        <div class="mt-4 flex justify-center items-center gap-3">
+            <span class="h-[1px] w-10 bg-cyan-500"></span>
+            <p class="text-cyan-400 text-sm tracking-[0.5em] font-bold uppercase">Digital Modder Lab</p>
+            <span class="h-[1px] w-10 bg-cyan-500"></span>
+        </div>
+    </header>
+
+    <!-- Grid Menu -->
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- SECTION: DRAG HS -->
+        <div class="card-neon overflow-hidden animate__animated animate__fadeInLeft">
+            <div class="badge-title text-white">📂 Drag HS Series</div>
+            <div class="flex flex-col">
+                <div class="list-row"><span>Drag HS 100%</span> <div class="kotak-biru">35K</div></div>
+                <div class="list-row"><span>Drag HS 90%</span> <div class="kotak-biru">30K</div></div>
+                <div class="list-row"><span>Drag HS 80%</span> <div class="kotak-biru">25K</div></div>
+                <div class="list-row"><span>Drag HS 70%</span> <div class="kotak-biru">20K</div></div>
+                <div class="list-row"><span>Drag HS 60%</span> <div class="kotak-biru">15K</div></div>
+                <div class="list-row"><span>Drag HS 50%</span> <div class="kotak-biru">10K</div></div>
+                <div class="list-row"><span>Drag HS 40%</span> <div class="kotak-biru">7K</div></div>
+            </div>
+        </div>
+
+        <!-- SECTION: STABILIZER (PISAH) -->
+        <div class="card-neon overflow-hidden animate__animated animate__fadeInUp">
+            <div class="badge-title text-cyan-400">⚡ Stabilizer Menu</div>
+            <div class="flex flex-col">
+                <div class="list-row"><span>Stabilizer VIP</span> <div class="kotak-biru">30K</div></div>
+                <div class="list-row"><span>Stabilizer V3</span> <div class="kotak-biru">20K</div></div>
+                <div class="list-row"><span>Stabilizer V2</span> <div class="kotak-biru">15K</div></div>
+                <div class="list-row border-b-0"><span>Stabilizer V1</span> <div class="kotak-biru">10K</div></div>
+                <div class="p-6 text-center bg-cyan-500/5">
+                    <p class="text-xs text-cyan-500 font-bold uppercase">No Lag • No Delay • Smooth</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: EASY DRAG (LENGKAP) -->
+        <div class="card-neon overflow-hidden animate__animated animate__fadeInRight">
+            <div class="badge-title text-green-400">🎯 Easy Drag Menu</div>
+            <div class="flex flex-col">
+                <div class="list-row"><span>Easy Drag VIP</span> <div class="kotak-biru">25K</div></div>
+                <div class="list-row"><span>Easy Drag V2</span> <div class="kotak-biru">15K</div></div>
+                <div class="list-item flex flex-col p-0">
+                    <div class="list-row"><span>Easy Drag V1</span> <div class="kotak-biru">10K</div></div>
+                    <div class="list-row border-b-0"><span>Easy Drag Lite</span> <div class="kotak-biru">5K</div></div>
+                </div>
+                <div class="p-6 text-center bg-green-500/5">
+                    <p class="text-xs text-green-500 font-bold uppercase">Auto Lock • All Device</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: SPECIALS -->
+        <div class="card-neon overflow-hidden animate__animated animate__fadeInUp">
+            <div class="badge-title text-purple-400">💎 Special Files</div>
+            <div class="flex flex-col">
+                <div class="list-row font-bold"><span>BODY HS (BEST SELLER)</span> <div class="kotak-biru">45K</div></div>
+                <div class="list-row"><span>Aimlock X Stabilizer</span> <div class="kotak-biru">15K</div></div>
+                <div class="list-row border-b-0"><span>Hologram Senjata</span> <div class="kotak-biru">15K</div></div>
+            </div>
+        </div>
+
+        <!-- SECTION: PANEL (WIDE) -->
+        <div class="lg:col-span-2 card-neon overflow-hidden animate__animated animate__fadeInUp">
+            <div class="badge-title text-blue-400">🖥 Drip Client Panel Access</div>
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <div class="list-row"><span>Drip Client - 1 Day</span> <div class="kotak-biru">40K</div></div>
+                <div class="list-row"><span>Drip Client - 3 Day</span> <div class="kotak-biru">65K</div></div>
+                <div class="list-row"><span>Drip Client - 7 Day</span> <div class="kotak-biru">110K</div></div>
+                <div class="list-row"><span>Drip Client - 15 Day</span> <div class="kotak-biru">160K</div></div>
+                <div class="list-row md:col-span-2 bg-blue-500/10 border-b-0">
+                    <span class="font-bold text-blue-400 italic">⭐ Drip Client - 30 Day Full Access</span> 
+                    <div class="kotak-biru">260K</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Banner -->
+    <div class="max-w-7xl mx-auto mt-16 px-4">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div class="p-4 card-neon text-center text-[10px] font-bold tracking-widest text-gray-400">🛡️ ANTIBAND</div>
+            <div class="p-4 card-neon text-center text-[10px] font-bold tracking-widest text-gray-400">🚫 NO BLACKLIST</div>
+            <div class="p-4 card-neon text-center text-[10px] font-bold tracking-widest text-gray-400">⚙️ NO ROOT</div>
+            <div class="p-4 card-neon text-center text-[10px] font-bold tracking-widest text-gray-400">📱 NO VIRTUAL</div>
+            <div class="p-4 card-neon text-center text-[10px] font-bold tracking-widest text-gray-400">🔥 NO SC</div>
+        </div>
+    </div>
+
+    <!-- Footer Action -->
+    <div class="mt-24 text-center px-4">
+        <a href="https://wa.me/6285210815266?text=Halo%20min%20saya%20ingin%20order%20file" 
+           class="btn-wa inline-flex items-center px-12 py-6 rounded-2xl text-white font-black text-xl md:text-3xl">
+            <i class="fab fa-whatsapp mr-4 text-4xl"></i> ORDER / BUY NOW
+        </a>
+
+        <div class="mt-12 flex flex-col md:flex-row justify-center items-center gap-8">
+            <a href="https://whatsapp.com/channel/0029Vb7MLmRI7Be5tQKbtF3W" class="text-gray-500 hover:text-cyan-400 transition font-bold tracking-widest uppercase text-xs">
+                <i class="fas fa-check-double mr-2"></i> Testimoni Pembeli
+            </a>
+            <span class="hidden md:block text-gray-800">|</span>
+            <a href="https://whatsapp.com/channel/0029Vb7MLmRI7Be5tQKbtF3W" class="text-gray-500 hover:text-cyan-400 transition font-bold tracking-widest uppercase text-xs">
+                <i class="fas fa-gift mr-2"></i> Ambil File Free
+            </a>
+        </div>
+
+        <p class="mt-20 text-[10px] text-gray-700 font-orbitron tracking-[1em] uppercase">XDXDXITERZ OFFICIAL &copy; 2026</p>
+        <p class="mt-2 text-xs text-gray-800 italic font-medium">"Suka bagi bagi file free (Jangan berharap lebih file free)"</p>
+    </div>
+
+</body>
+</html>
